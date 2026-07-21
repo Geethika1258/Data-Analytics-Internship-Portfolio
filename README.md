@@ -35,12 +35,41 @@ During this internship, I worked on real-world data analytics projects involving
 
 # 📂 Internship Projects
 
-| Task | Project | Technologies |
-|------|---------|--------------|
-| ✅ Task 1 | Data Cleaning & Preprocessing | Python, Pandas |
-| ✅ Task 2 | Exploratory Data Analysis | Python, Matplotlib, Seaborn, SQL |
-| ✅ Task 3 | Interactive Power BI Dashboard | Power BI, DAX |
-| ✅ Task 4 | Data Storytelling & Statistical Validation | Python, SciPy, Statistics |
+# 📂 Internship Projects
+
+## 📌 Task 1 – Data Cleaning & Preprocessing
+- Cleaned and prepared the raw dataset for analysis.
+- Handled missing values, duplicates, and data quality issues.
+- Performed feature engineering and data validation.
+
+**Tools:** Python, Pandas
+
+---
+
+## 📌 Task 2 – Exploratory Data Analysis (EDA)
+- Conducted exploratory data analysis to identify trends and patterns.
+- Created visualizations to understand customer behavior and sales performance.
+- Generated business insights from the dataset.
+
+**Tools:** Python, Pandas, Matplotlib, Seaborn, SQL
+
+---
+
+## 📌 Task 3 – Interactive Power BI Dashboard
+- Developed an interactive Power BI dashboard.
+- Designed KPI cards, charts, slicers, and drill-down features.
+- Presented business metrics in a visually engaging format.
+
+**Tools:** Power BI, DAX
+
+---
+
+## 📌 Task 4 – Data Storytelling & Statistical Validation
+- Applied statistical hypothesis testing (t-Test, ANOVA, Chi-Square).
+- Validated business insights using statistical methods.
+- Presented findings through storytelling and business recommendations.
+
+**Tools:** Python, SciPy, Statistics
 
 > **Repository Links:** *(Add your GitHub repository links here after uploading.)*
 
