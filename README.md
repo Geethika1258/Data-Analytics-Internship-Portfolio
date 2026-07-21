@@ -1,2 +1,143 @@
-# Data-Analytics-Internship-Portfolio
-A complete Data Analytics Internship portfolio showcasing Python, SQL, Power BI, EDA, statistical analysis, dashboards, and business insights developed during the ApexPlanet Software Pvt. Ltd. internship.
+# 📊 Data Analytics Internship Portfolio
+
+![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)
+![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)
+![SQL](https://img.shields.io/badge/SQL-Database-orange?logo=mysql)
+![Power%20BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
+---
+
+# 👋 Hello, I'm Geethika Kurumoji
+
+🎓 **M.Sc. Applied Statistics Graduate**
+
+📊 Aspiring **Data Analyst** passionate about transforming raw data into actionable business insights through data analysis, visualization, and statistical techniques.
+
+This repository serves as the **master portfolio** of all the projects completed during my **Data Analytics Internship at ApexPlanet Software Pvt. Ltd.**
+
+---
+
+# 🚀 Internship Overview
+
+During this internship, I worked on real-world data analytics projects involving:
+
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis (EDA)
+- SQL Analysis
+- Power BI Dashboard Development
+- Data Storytelling
+- Statistical Validation
+- Business Recommendations
+- GitHub Documentation
+
+---
+
+# 📂 Internship Projects
+
+| Task | Project | Technologies |
+|------|---------|--------------|
+| ✅ Task 1 | Data Cleaning & Preprocessing | Python, Pandas |
+| ✅ Task 2 | Exploratory Data Analysis | Python, Matplotlib, Seaborn, SQL |
+| ✅ Task 3 | Interactive Power BI Dashboard | Power BI, DAX |
+| ✅ Task 4 | Data Storytelling & Statistical Validation | Python, SciPy, Statistics |
+
+> **Repository Links:** *(Add your GitHub repository links here after uploading.)*
+
+- 🔗 Task 1 Repository
+- 🔗 Task 2 Repository
+- 🔗 Task 3 Repository
+- 🔗 Task 4 Repository
+
+---
+
+# 🛠️ Technical Skills
+
+### Programming
+- Python
+- SQL
+
+### Data Analysis
+- Pandas
+- NumPy
+- SciPy
+
+### Data Visualization
+- Matplotlib
+- Seaborn
+- Power BI
+
+### Tools
+- Jupyter Notebook
+- Git
+- GitHub
+- Microsoft PowerPoint
+- Microsoft Excel
+
+---
+
+# 📈 Key Skills Demonstrated
+
+✔ Data Cleaning
+
+✔ Exploratory Data Analysis (EDA)
+
+✔ Data Visualization
+
+✔ Dashboard Design
+
+✔ Statistical Hypothesis Testing
+
+✔ Business Analytics
+
+✔ Data Storytelling
+
+✔ Business Recommendations
+
+✔ GitHub Documentation
+
+---
+
+# 📽️ Internship Presentation
+
+This portfolio also includes the final internship presentation summarizing:
+
+- Project Overview
+- Data Analysis
+- Dashboard Design
+- Statistical Validation
+- Business Insights
+- Recommendations
+
+---
+
+# 📊 Internship Outcomes
+
+Throughout this internship, I gained practical experience in:
+
+- Cleaning and preparing real-world datasets
+- Performing exploratory data analysis
+- Building interactive dashboards
+- Applying statistical tests (t-Test, ANOVA, Chi-Square)
+- Deriving actionable business insights
+- Presenting findings through professional reports and presentations
+
+---
+
+# 📫 Connect with Me
+
+**LinkedIn:** https://www.linkedin.com/in/YOUR-LINKEDIN
+
+**GitHub:** https://github.com/YOUR-GITHUB
+
+**Email:** your.email@example.com
+
+---
+
+# 🙏 Acknowledgement
+
+I sincerely thank **ApexPlanet Software Pvt. Ltd.** for providing this valuable internship opportunity, which enhanced my practical knowledge of data analytics and strengthened my problem-solving and analytical skills.
+
+---
+
+⭐ **If you found this portfolio useful, feel free to explore the individual project repositories and connect with me on LinkedIn!**
