@@ -73,10 +73,10 @@ During this internship, I worked on real-world data analytics projects involving
 
 > **Repository Links:** *(Add your GitHub repository links here after uploading.)*
 
-- 🔗 Task 1 Repository
-- 🔗 Task 2 Repository
-- 🔗 Task 3 Repository
-- 🔗 Task 4 Repository
+- ** 🔗 Task 1 Repository ** [https://github.com/Geethika1258/ApexPlanet-Task1-Data-Immersion-Wrangling]
+- ** 🔗 Task 2 Repository ** [https://github.com/Geethika1258/ApexPlanet-Task2-EDA-Business-Intelligence]
+- ** 🔗 Task 3 Repository ** [https://github.com/Geethika1258/Sales-Performance-Dashboard-PowerBI]
+- ** 🔗 Task 4 Repository ** [https://github.com/Geethika1258/task4-data-storytelling-statistical-validation]
 
 ---
 
