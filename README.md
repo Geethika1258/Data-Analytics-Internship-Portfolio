@@ -126,9 +126,9 @@ Throughout this internship, I gained practical experience in:
 
 # 📫 Connect with Me
 
-**LinkedIn:** (https://www.linkedin.com/in/geethika-kurumoji-72994b23b/)
+**LinkedIn:** [https://www.linkedin.com/in/geethika-kurumoji-72994b23b/]
 
-**GitHub:** https://github.com/YOUR-GITHUB
+**GitHub:** [https://github.com/Geethika1258]
 
 **Email:** geethikakurumoji@gmail.com
 
